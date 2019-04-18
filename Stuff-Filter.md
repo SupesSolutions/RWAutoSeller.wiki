@@ -7,3 +7,5 @@ An example of a stuff variation is a Jade Large Statue which as a stuff of Jade,
 Note that most ranged weapons don't contain a stuff (e.g. bows, even though they specify in the recipe that is made from wood, doesn't actually have a stuff) and therefore wont appear using this filter.  If there is no material in the name of the item, it has no stuff (notice that there is no such item as a wooden bow).
 
 Stick to Statues and other furniture as these are the main use of this filter.
+
+You can select more than one stuff but using modifier keys (e.g. ctrl)
