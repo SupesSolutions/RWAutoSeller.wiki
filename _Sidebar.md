@@ -5,7 +5,7 @@
   <li>[[Filters|Filters]]</li>
 <ul>
       <li>[[Age Filter|Age Filter]]</li>
-      <li>Sub-page two</li>
+      <li>[[Apparel Filter|Apparel Filter]]</li>
     </ul>
   </li>    
 </ul>
