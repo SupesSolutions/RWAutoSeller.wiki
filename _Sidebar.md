@@ -16,6 +16,7 @@
       <li>[[Named Filter|Named Filter]]</li>
       <li>[[Race Filter|Race Filter]]</li>
       <li>[[Currently Ill Filter|Sick Filter]]</li>
+      <li>[[Quality Filter|Quality Filter]]</li>
       <li>[[Skill Filter|Skill Filter]]</li>
       <li>[[Statistics Filter|Statistics Filter]]</li>
       <li>[[Made of Material Filter|Stuff Filter]]</li>
