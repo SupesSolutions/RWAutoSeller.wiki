@@ -6,6 +6,7 @@
 <ul>
       <li>[[Age Filter|Age Filter]]</li>
       <li>[[Apparel Filter|Apparel Filter]]</li>
+      <li>[[Bonded Filter|Bonded Filter]]</li>
     </ul>
   </li>    
 </ul>
