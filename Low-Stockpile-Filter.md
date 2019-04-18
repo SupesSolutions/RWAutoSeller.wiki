@@ -1,4 +1,4 @@
-The Low Stockpile Filter (aka Low Stack Filter) checks how many of an item you have.
+The Low Stockpile Filter (aka Low Stack Filter) checks how many of an item you have.  this allows you to buy or sell only when you have low stock of an item (or if the group is negated, high stock of an item).
 
 it checks by type, so stats like quality and stuff type are ignored, and will all be part of the same count.  This is fine for the intended purpose of this filter, as it is intended to be used for things like food, medicine and other stacked items.
 
