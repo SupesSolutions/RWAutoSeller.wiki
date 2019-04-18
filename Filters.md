@@ -14,6 +14,7 @@ There are many filters available (listed below), but the most common used filter
       <li>[[Health/Hitpoints Filter|Health Filter]]</li>
       <li>[[Low Stockpile Filter|Low Stockpile Filter]]</li>
       <li>[[Named Filter|Named Filter]]</li>
+      <li>[[Quality Filter|Quality Filter]]</li>
       <li>[[Race Filter|Race Filter]]</li>
       <li>[[Currently Ill Filter|Sick Filter]]</li>
       <li>[[Skill Filter|Skill Filter]]</li>
