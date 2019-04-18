@@ -4,7 +4,7 @@
 <li>[[Groups|Groups]]</li>
   <li>[[Filters|Filters]]</li>
 <ul>
-      <li>Sub-page</li>
+      <li>[[Age Filter|Age Filter]]</li>
       <li>Sub-page two</li>
     </ul>
   </li>    
