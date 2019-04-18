@@ -24,3 +24,5 @@ There are many filters available (listed below), but the most common used filter
       <li>[[Buy Price Filter|Value Filter]]</li>
       <li>[[Work Capable Filter|WorkTag Filter]]</li>
     </ul>
+
+The AutoSeller framework also allows for external/custom filters to be added, all filters external or otherwise use the RWASFilterLib.IBaseFilter interface.  this allows for Mod Specific filters to be added, such as the Mod Specific Infused Filter.
