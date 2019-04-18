@@ -1,6 +1,6 @@
 Groups are containers that don't do much by themselves, but rather they control the logic between multiple filters or even between other groups.
 
-If you create a rule with multiple groups, it is highly recommended to name each group to make your rules easier to maintain should you need to edit them later.
+If you create a rule with multiple groups, it is highly recommended to name each group to make your rules easier to maintain should you need to edit them later.  Naming your group can be done via the text box at the top right of the edit rule interface.
 
 Every rule contains at least one Root Group, which can be switched between on the top of the edit rule interface.  At this time only the Auto Caravan Equip extension uses more than one Root Group.
 
