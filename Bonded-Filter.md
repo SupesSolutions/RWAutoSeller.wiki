@@ -1,0 +1,1 @@
+The Bonded Filter checks if an animal has or hasn't got a Bond with another pawn.  If the item being checked is not an animal, then a miss is returned.
