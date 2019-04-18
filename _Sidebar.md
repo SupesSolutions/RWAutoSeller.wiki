@@ -1,8 +1,9 @@
 <ul>
-  <li>[[Home|Home]]</li>
+<li>[[Home|Home]]</li>
 <li>[[Rules|Rules]]</li>
 <li>[[Groups|Groups]]</li>
-  <li>[[Filters|Filters]]</li>
+<li>
+<details><summary>[[Filters|Filters]]</summary>
 <ul>
       <li>[[Age Filter|Age Filter]]</li>
       <li>[[Animal Filter|Animal Filter]]</li>
@@ -22,5 +23,5 @@
       <li>[[Buy Price Filter|Value Filter]]</li>
       <li>[[Work Capable Filter|WorkTag Filter]]</li>
     </ul>
-  </li>    
+  </details></li>
 </ul>
