@@ -12,6 +12,13 @@
       <li>[[Gender Filter|Gender Filter]]</li>
       <li>[[Health/Hitpoints Filter|Health Filter]]</li>
       <li>[[Low Stockpile Filter|Low Stockpile Filter]]</li>
+      <li>[[Named Filter|Named Filter]]</li>
+      <li>[[Race Filter|Race Filter]]</li>
+      <li>[[Currently Ill Filter|Sick Filter]]</li>
+      <li>[[Skill Filter|Skill Filter]]</li>
+      <li>[[Statistics Filter|Statistics Filter]]</li>
+      <li>[[Made of Material Filter|Stuff Filter]]</li>
+
     </ul>
   </li>    
 </ul>
