@@ -9,3 +9,5 @@ when using AND logic, all filters/groups must evaluate as true for the current g
 when using OR logic, at least one filters/group must evaluate as true for the current group to evaluate as true.
 
 You can invert the results of a group by right clicking and selecting Negate, this can be used for creating exceptions.
+
+Groups can be set to inactive, which allows you to keep the group in the rule without having to delete the group.
