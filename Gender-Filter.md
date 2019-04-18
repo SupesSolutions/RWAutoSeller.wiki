@@ -1,0 +1,1 @@
+The Gender Filter checks whether a pawn is a male or a female, if the item being checked is not a pawn or does not have genders, then a miss is returned.
