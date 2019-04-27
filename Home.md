@@ -25,6 +25,8 @@ AutoSeller is an Extendable Framework, and can use Filters outside of the main m
 
 **Creating a rule in AutoSeller 2**
 
+[![Video](https://i.ytimg.com/vi/GcqeTngSs9s/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLAIyiKB8EHcTwquRZJ-akRUEK3pOQ)](https://www.youtube.com/watch?v=GcqeTngSs9s&list=PLYf43c9NOlADXaFYHGTwAlGZpRj5eaQeK)
+
 Rules now consist of Groups and Filters.  Rule options/settings are at the top of the interface, be sure to set the Rule Description, since unlike AutoSeller 1, Rules are not named for you (this is because rules can become very complex)
 
 Groups don't do anything by themselves but they can hold Filters and other Groups.  You can completely ignore using Groups if you want and only use the Root Group to store your Filters.
