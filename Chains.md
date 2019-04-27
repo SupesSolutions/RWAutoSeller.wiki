@@ -2,7 +2,7 @@ Chain Rules are a special type of rule that has other rules nested within them.
 
 Chain Rules can use groups and filters just as any other rule can, and any nested rules will also be affected by the groups/filters in the chain
 
-Library functions trigger on the deepest normal rule in the Chain (know as the 'End Rule'), what this means is that the properties set by the End Rule will be applied (with filters/groups augmented by the Chain Rule).
+Library functions trigger on the deepest normal rule in the Chain (know as the 'End Rule'), what this means is that the properties set by the End Rule will be applied (augmented by the Chain Rules filters/groups).
 
 If the Chain Rule has no groups/filters but the End Rule does, a pass-through effect will happen and only the End Rule's Filters/Group will be used.  The same 'pass-through' effect can happen in the opposite way round.
 
