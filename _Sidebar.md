@@ -1,9 +1,9 @@
 <ul>
 <li>[[Home|Home]]</li>
-<li>[[Rules|Rules]]</li>
+<li><details><summary>[[Rules|Rules]]</summary>
+<ul><li>[[Chains|Chains]]</li></ul></details></li>
 <li>[[Groups|Groups]]</li>
-<li>
-<details><summary>[[Filters|Filters]]</summary>
+<li><details><summary>[[Filters|Filters]]</summary>
 <ul>
       <li>[[Age Filter|Age Filter]]</li>
       <li>[[Animal Filter|Animal Filter]]</li>
