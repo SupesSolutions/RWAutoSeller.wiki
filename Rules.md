@@ -1,6 +1,6 @@
 Rules define what items are affected (through groups and filters) and how it affects items.
 
-AutoSeller comes with the Trade rule type, at it's most technical the list of tradeable items are run through the groups/filters, those that remain are counted, and then what is sold/bought is adjusted based on what has been set in rule properties.
+AutoSeller comes with the Trade rule type, which at it's most technical the list of tradeable items are run through the groups/filters, those that remain are counted, and then what is sold/bought is adjusted based on what has been set in rule properties.
 
 Trade rule properties are:
 
