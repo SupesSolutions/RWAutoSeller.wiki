@@ -25,4 +25,5 @@
       <li>[[Work Capable Filter|WorkTag Filter]]</li>
     </ul>
   </details></li>
+<li>[[Reports Printer|Reports Printer]]</li>
 </ul>
