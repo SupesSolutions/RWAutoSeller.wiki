@@ -26,4 +26,5 @@
     </ul>
   </details></li>
 <li>[[Reports Printer|Reports Printer]]</li>
+<li>[[Trading Behaviour Dialog|Trading Behaviour Dialog]]</li>
 </ul>
