@@ -18,3 +18,6 @@ When this and 'Include Unavailable Items' are selected, pawns equipped apparel a
 **Include Inventory Items**
 When this and 'Include Unavailable Items' are selected, pawns inventory items (often meals) are included in the count. 
  This does not include prisoners.
+
+**Repetition**
+When trade items are run through the rules, this is usually done once.  Sometimes when the colony or the trader run out of silver, their silver sometimes goes back into the green because of another rule, Increasing Repetitions can help catch items that were skipped.  Works best on rule sets with a mix of sell and buy rules.
