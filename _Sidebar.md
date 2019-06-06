@@ -20,6 +20,7 @@
       <li>[[Skill Filter|Skill Filter]]</li>
       <li>[[Statistics Filter|Statistics Filter]]</li>
       <li>[[Made of Material Filter|Stuff Filter]]</li>
+      <li>[[Time Filter|Time Filter]]</li>
       <li>[[Trait Filter|Trait Filter]]</li>
       <li>[[Buy Price Filter|Value Filter]]</li>
       <li>[[Work Capable Filter|WorkTag Filter]]</li>
