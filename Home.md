@@ -13,7 +13,7 @@ If you plan to use AutoSeller with caravans, you'll need to build a Trade Report
 
 If AI Selling is enabled it will, by default give a job to the best negotiator available, some social skill is also gained during the job.
 
-Buying Rules can be set buy creating a rule as normal, and setting the Reorder Point and Restock Levels. when your stock goes below the Reorder Point, you will buy stock up to the Restock Level. By setting Sell Point and Reorder Points, you can avoid getting too low levels of stock or storing too much of an item.
+Buying Rules can be set by creating a rule as normal, and setting the Reorder Point and Restock Levels. when your stock goes below the Reorder Point, you will buy stock up to the Restock Level. By setting Sell Point and Reorder Points, you can avoid getting too low levels of stock or storing too much of an item.
 
 **Specific AutoSeller 2 features**
 
