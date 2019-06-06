@@ -6,5 +6,5 @@ If you have Row Def selected (which it is by default) then the count of items of
 
 If you have Specific Def selected, then you will need to search for the item type that you'd like to check for and select it, once selected, the searchlist will disappear.  The type of the current item is ignored and instead uses the selected defs count.
 
-it highly recommended to pair this filter with a category filter, and add the Low Stockpile Filter last.
+Because this filter is more taxing than most other filters, it highly recommended to pair this filter with a category filter, and add the Low Stockpile Filter last so it only runs the filter when needed.
 
