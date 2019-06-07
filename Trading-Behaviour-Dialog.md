@@ -1,6 +1,6 @@
 Trading Behaviour options are map specific, and modify everything on how counts are done, how things are selected during trading and who does the trading.
 
-<img src="images/BehaviourDialog.png" height="228" width="400"/>
+<img src="images/BehaviourDialog.png" height="285" width="500"/>
 
 **Improved Stackable Sell Behaviour**
 If this is off, each row as it appears in the trade dialog is treated separately.  But when it is on however, matching rows are all put into one big pool and the count is used on the pool rather than just the individual rows.  This option is a legacy setting, and was made available for troubleshooting, but the code this option runs has been tested for years so it is extremely unlikely to ever need turning off, so should always be left on.
