@@ -6,6 +6,8 @@ Every rule contains at least one Root Group, which can be switched between on th
 
 A group can be toggled between AND logic or OR logic (shown as Venn Diagrams), by default they evaluate as AND.
 
+<img src="images/AndVenn.png"/>
+
 when using AND logic, all filters/groups must evaluate as true for the current group to evaluate as true.
 
 when using OR logic, at least one filters/group must evaluate as true for the current group to evaluate as true.
