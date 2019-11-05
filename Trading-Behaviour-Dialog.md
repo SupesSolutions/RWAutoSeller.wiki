@@ -21,5 +21,8 @@ When this and 'Include Unavailable Items' are selected, pawns equipped apparel a
 When this and 'Include Unavailable Items' are selected, pawns inventory items (often meals) are included in the count. 
  This does not include prisoners.
 
+**Alternate Shopping List Behaviour**
+When unchecked, the default behaviour when a caravan carrying a shopping list is to use the rules that come from the originating colony map along with any other trade settings on that map.  But if checked, it wont use the colony map rules, but instead it will attempt to sell all items held by the caravan, food and pawns will remain unsold.  checked or unchecked, you will still require to have an active Trade Reports Printer in the originating colony.
+
 **Repetition**
 When trade items are run through the rules, this is usually done once.  Sometimes when the colony or the trader run out of silver, their silver sometimes goes back into the green because of another rule, Increasing Repetitions can help catch items that were skipped.  Works best on rule sets with a mix of sell and buy rules.
