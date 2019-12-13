@@ -1,8 +1,8 @@
 <ul>
 <li>[[Home|Home]]</li>
 <li><details><summary>[[Rules|Rules]]</summary>
-<ul><li>[[Chains|Chains]]</li></ul></details></li>
-<li>[[Groups|Groups]]</li>
+<ul><li>[[Chains|Chains]]</li><li>[[Sorter|Sorter]]</li>
+</ul></details></li><li>[[Groups|Groups]]</li>
 <li><details><summary>[[Filters|Filters]]</summary>
 <ul>
       <li>[[Age Filter|Age Filter]]</li>
