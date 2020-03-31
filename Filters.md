@@ -19,7 +19,9 @@ There are many filters available (listed below), but the most common used filter
       <li>[[Race Filter|Race Filter]]</li>
       <li>[[Currently Ill Filter|Sick Filter]]</li>
       <li>[[Skill Filter|Skill Filter]]</li>
+	  <li>[[Smeltable/Can Smelt Filter|Smelt Filter]]</li>
       <li>[[Statistics Filter|Statistics Filter]]</li>
+	  <li>[[Serum Filter|Serum Filter]]</li>
       <li>[[Made of Material Filter|Stuff Filter]]</li>
       <li>[[Time Filter|Time Filter]]</li>
       <li>[[Time Until Rot Filter|Time Until Rot Filter]]</li>
